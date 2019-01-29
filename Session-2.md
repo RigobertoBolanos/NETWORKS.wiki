@@ -124,8 +124,11 @@ Incluye los protocolos:
 * Telnet: para login remoto
 
 Los servicios del nivel de aplicación se implementan como procesos Demonios
+
 **Demonios:** Procesos que, una vez inicializados esperan a ser llamados para realizar una tarea específica
+
 **Demonios Stand-Alone:** Ejecuta toda la tarea del demonio, es invocado por el root como una tarea en background
+
 **Demonios Servidor:** Divide la tarea en dos procesos: Padre e hijo. El demonio padre espera y escucha por una solicitud; una vez ocurre, genera un proceso hijo para atender el trabajo actual. El proceso hijo hereda la conexión realizada por el padre. Cuando el hijo termina su tarea muere, pero el proceso padre continúa esperando solicitudes
 
 ### 2.1.4.1. PROTOCOLO TELNET
@@ -135,3 +138,65 @@ Los servicios del nivel de aplicación se implementan como procesos Demonios
 ### 2.10.4.2. PROTOCOLO FTP (File Transmission Protocol)
 * Aisla al usuario de las variaciones en los sistemas de almacenamiento de archivos entre dos hosts
 Esta relacionado con los protocolos TCP y telnet
+
+# 3. DIRECCIONES IP
+* Número que permite identificar de forma única a cada equipo dentro de la red
+* Define la ruta de transmisión del mensaje (Proceso de enrutamiento)
+* En java la clase **InetAddress** es la clase utilizada para el manejo de las direcciones IP
+
+## 3.1. DIRECCIONAMIENTO EN INTERNET
+* Llamado número o dirección IP, es una dirección única en el mundo. Identifica la ubicación de un equipo en la red
+**Dirección IP = f(Red, Host)**
+* IPv4: Formada por 32 bits, organizados en octetos. Cada octeto se representa por su equivalente decimal, un número entre 0 y 255
+Ej: 200.3.192.127
+
+### 3.1.1. CLASES DE DIRECCIONES IP
+#### 3.1.1.1. DIRECCIONES CLASSFULL
+Las direcciones se dividen en dos partes, una define cuales bits se utilizan para identificar a la red y otra que define cuales bits se usan para identificar a cada equipo dentro de la red.
+
+Para identificar los equipos dentro de una misma red, se utiliza la máscara de red, un número de IP donde todos los bits que corresponden a la red se colocan en uno (1)
+
+**A) Direcciones Clase A (Prefijo /8):**
+*Para redes con un número muy grande de hosts, cada red permite definir hasta 2^24 - 2 restando los numeros 0.0.0.0 y 1.1.1.1 que no pueden asignarse a equipos individuales
+* Permite definir 2^7 - 2 redes restando la 0.0.0.0 que se reserva para el uso como ruta por defecto y 127.0.0.0 que se reserva para el uso de loopback
+* En su representación binaria el primer bit es cero (0), los siguientes siete (7) identifican la red y los 24 restantes identifican al host
+* En su representación decimal, el primer segmento se representa con un número entre 1 y 126
+
+**B) Direcciones Clase B (Prefijo /16):**
+* Para redes medianas, puede direccionar hasta 2^16 -2 equipos
+* La capacidad de este bloque de direcciones (2^30) corresponde al 25% del total del espacio de direccionamiento de IPv4. Permite definir 2^14 redes
+* En su presentación binaria, los dos primeros bits siempre son uno y cero (1 0). Los siguientes 14 identifican la red y los 16 restantes identifican al host
+En su notación decimal, el primer segmento esta representado por un número entre 128 y 191
+
+**C) Direcciones Clase C (Prefijo /24):**
+* Para redes LAN pequeñas, puede direccionar hasta 2^8 - 2 equipos
+* Su capacidad 2^29 corresponde al 12,5% del total del espacio de direccionamiento de IPv4. Permite definir 2^21 redes
+* En su representación binaria, los tres primeros bits son uno, uno y cero (1 1 0). Los siguientes 21 bits identifican la red, los 8 restantes el host
+* En su notación decimal, el primer segmento está representado por un número entre 192 y 223
+
+**D) Direcciones Clase D: 
+* Los cuatro primeros bits en 1110
+* Se usan para implementar el uso de comunicaciones multicast
+
+**E) Direcciones Clase E:
+* Se utilizan con fines experimentales y no están disponibles para uso general
+* Sus primeros cuatro bits tienen los valores 1111
+
+#### 3.1.1.2. LIMITACIONES DE DIRECCIONAMIENTO
+* Se estandarizó el espacio de direcciones a 32 bits, por tanto solo hay 2^32 direcciones IP disponibles
+
+#### 3.1.1.3. DIRECCIONES CLASSLESS
+* Se habla únicamente de prefijo de red y campo de host. No se habla de máscara de subred, sino de longitud de prefijo o máscara del prefijo
+Ej: 
+200.3.193.12/22
+El prefijo indica que los 22 primeros bits se utilizan para identificar a red y los 10 restantes para identificar a los host dentro de ella
+
+### 3.1.2. DIRECCIÓN DE LOOPBACK
+* Interfaz que pertenece al bloque reservado entre 127.0.0.0 y 127.255.255.254
+* La mayoría de los sistemas utilizan la dirección 127.0.0.1 para esta interfaz, a la cual se le asigna el nombre de localhost.
+* Un datagrama IP que se envíe a la dirección de loopback no llega a la red física, se utiliza para comprobar el correcto funcionamiento del protocolo IP en el equipo local
+
+## 3.2. DNS: DOMAIN NAME SYSTEM
+
+
+ 
