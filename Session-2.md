@@ -174,11 +174,11 @@ En su notación decimal, el primer segmento esta representado por un número ent
 * En su representación binaria, los tres primeros bits son uno, uno y cero (1 1 0). Los siguientes 21 bits identifican la red, los 8 restantes el host
 * En su notación decimal, el primer segmento está representado por un número entre 192 y 223
 
-**D) Direcciones Clase D: 
+**D) Direcciones Clase D:**
 * Los cuatro primeros bits en 1110
 * Se usan para implementar el uso de comunicaciones multicast
 
-**E) Direcciones Clase E:
+**E) Direcciones Clase E:**
 * Se utilizan con fines experimentales y no están disponibles para uso general
 * Sus primeros cuatro bits tienen los valores 1111
 
