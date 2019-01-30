@@ -1,0 +1,2 @@
+# Conceptos:
+* Time to live: 
