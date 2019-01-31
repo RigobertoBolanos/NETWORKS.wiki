@@ -32,17 +32,17 @@ Proceso:
 
 ### 3.3.1. FACTORY METHODS (CONSTRUCTORES)
 * Métodos estáticos que devuelven una instancia de esa misma clase
-* static InetAddress getLocalHost(): Devuelve objeto InetAddress correspondiente a la máquina local
-* static InetAddress getByName(String host): Devuelve objeto InetAddress para el host especificado en el parámetro
-* static InetAddress[] getAllByName(String host): Devuelve arreglo de objetos InetAddress de cada unoa de las direcciones IP conocidas por el nombre de host especificado
+* **static InetAddress getLocalHost():** Devuelve objeto InetAddress correspondiente a la máquina local
+* **static InetAddress getByName(String host):** Devuelve objeto InetAddress para el host especificado en el parámetro
+* **static InetAddress[] getAllByName(String host):** Devuelve arreglo de objetos InetAddress de cada unoa de las direcciones IP conocidas por el nombre de host especificado
 
 ### 3.3.2. INTROSPECCIÓN: MÉTODOS DE INSTANCIA
-* byte[] getAddress(): Devuelve arreglo de bytes de la dirección IP representada por el objeto InetAddress
-* String getHostName(): Devuelve el nombre del host representado por el objeto
-* String getHostAddress(): Devuelve la IP del host
-* boolean isMulticastAddress(): Permite conocer si el objeto InetAddress representa una IP multicast (Clase D)
-* String toString(): Devuelve cadena que contiene el nombre del nodo y la IP
-* boolean equals(Object other): Devuelve true si el objeto InetAddress tiene la misma IP del nodo de parámetro
+* **byte[] getAddress():** Devuelve arreglo de bytes de la dirección IP representada por el objeto InetAddress
+* **String getHostName():** Devuelve el nombre del host representado por el objeto
+* **String getHostAddress():** Devuelve la IP del host
+* **boolean isMulticastAddress():** Permite conocer si el objeto InetAddress representa una IP multicast (Clase D)
+* **String toString():** Devuelve cadena que contiene el nombre del nodo y la IP
+* **boolean equals(Object other):** Devuelve true si el objeto InetAddress tiene la misma IP del nodo de parámetro
 
 ### 3.3.3. EXCEPCIONES
 * UnknownHostException: No pudo identificarse el host
