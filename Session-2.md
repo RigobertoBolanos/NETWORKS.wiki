@@ -157,28 +157,38 @@ Las direcciones se dividen en dos partes, una define cuales bits se utilizan par
 Para identificar los equipos dentro de una misma red, se utiliza la máscara de red, un número de IP donde todos los bits que corresponden a la red se colocan en uno (1)
 
 **A) Direcciones Clase A (Prefijo /8):**
-*Para redes con un número muy grande de hosts, cada red permite definir hasta 2^24 - 2 restando los numeros 0.0.0.0 y 1.1.1.1 que no pueden asignarse a equipos individuales
+
+* Inicia en 0
+* Para redes con un número muy grande de hosts, cada red permite definir hasta 2^24 - 2 restando los numeros 0.0.0.0 y 1.1.1.1 que no pueden asignarse a equipos individuales
 * Permite definir 2^7 - 2 redes restando la 0.0.0.0 que se reserva para el uso como ruta por defecto y 127.0.0.0 que se reserva para el uso de loopback
 * En su representación binaria el primer bit es cero (0), los siguientes siete (7) identifican la red y los 24 restantes identifican al host
 * En su representación decimal, el primer segmento se representa con un número entre 1 y 126
 
 **B) Direcciones Clase B (Prefijo /16):**
+
+* Inicia en 10
 * Para redes medianas, puede direccionar hasta 2^16 -2 equipos
 * La capacidad de este bloque de direcciones (2^30) corresponde al 25% del total del espacio de direccionamiento de IPv4. Permite definir 2^14 redes
 * En su presentación binaria, los dos primeros bits siempre son uno y cero (1 0). Los siguientes 14 identifican la red y los 16 restantes identifican al host
 En su notación decimal, el primer segmento esta representado por un número entre 128 y 191
 
 **C) Direcciones Clase C (Prefijo /24):**
+
+* Inicia en 110
 * Para redes LAN pequeñas, puede direccionar hasta 2^8 - 2 equipos
 * Su capacidad 2^29 corresponde al 12,5% del total del espacio de direccionamiento de IPv4. Permite definir 2^21 redes
 * En su representación binaria, los tres primeros bits son uno, uno y cero (1 1 0). Los siguientes 21 bits identifican la red, los 8 restantes el host
 * En su notación decimal, el primer segmento está representado por un número entre 192 y 223
 
 **D) Direcciones Clase D:**
+
+*Inicia en 1110
 * Los cuatro primeros bits en 1110
 * Se usan para implementar el uso de comunicaciones multicast
 
 **E) Direcciones Clase E:**
+
+* Inicia en 1111
 * Se utilizan con fines experimentales y no están disponibles para uso general
 * Sus primeros cuatro bits tienen los valores 1111
 
@@ -195,8 +205,3 @@ El prefijo indica que los 22 primeros bits se utilizan para identificar a red y 
 * Interfaz que pertenece al bloque reservado entre 127.0.0.0 y 127.255.255.254
 * La mayoría de los sistemas utilizan la dirección 127.0.0.1 para esta interfaz, a la cual se le asigna el nombre de localhost.
 * Un datagrama IP que se envíe a la dirección de loopback no llega a la red física, se utiliza para comprobar el correcto funcionamiento del protocolo IP en el equipo local
-
-## 3.2. DNS: DOMAIN NAME SYSTEM
-
-
- 
