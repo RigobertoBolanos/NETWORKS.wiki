@@ -37,4 +37,10 @@ Fourier demostró que cualquier función periódica de comportamiento razonable 
 
 ### 2.2.5. Fibra Óptica
 * Ancho de Banda mayor, mas de 50000 Gbps (50 Tbps) 
+* Utilizan fuentes de luz para producir las señales
+* Trenzado
 
+## MEDIOS DE TRANSMISIÓN NO GUIADO
+
+### POR ONDAS DE LUZ
+* Más suceptible a interferencias 
