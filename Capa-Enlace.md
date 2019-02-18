@@ -8,6 +8,7 @@ Los protocolos usados para determinar quién sigue en un canal de difusión o mu
 La subacapa MAC es la parte inferior de la capa de enlace
 
 ## 4.3. ETHERNET
+Es un estándar de redes LAN, define características de cableado y señalización a nivel físico y formatos de tramas de datos de nivel de enlace de datos del modelo OSI
 Diseños para redes personales, locales y de áreas metropolitanas están estandarizadas bajo IEEE 802
 **Tipos de Ethernet:**
 
@@ -15,7 +16,7 @@ Diseños para redes personales, locales y de áreas metropolitanas están estand
 * Conmutada: Dispositivos llamados switches se usan conectar distintas computadoras 
 
 ### 4.3.1. Capa Física de Ethernet Clásica
-* Computadores se conctan a cable coaxial en forma de bus
+* Computadores se concetan a cable coaxial en forma de bus
 * Codificación Manchester se usaba para el envío de información
 
 ### 4.3.2. El protocolo de subcapa MAC de la Ethernet clásica
@@ -30,7 +31,7 @@ Nuevo patrón de cableado, en donde cada estación cuenta con un cable dedicado 
 
 Los hub se saturaban y nació la Ethernet Conmutada, que se basa en un conmutador (switch), el  cual conecta a todos los puertos, cada cable conecta a una computadora, los switches sólo envían tramas a los puertos para los cuales están destinadas. Cada puerto es su propio dominio de colisión independiente
 
-# CAPA DE ENLACE CLASE
+# CAPA DE ENLACE (CLASE)
 **Transición de medio lógica a medio eléctrico**
 Servicios:
 * Proporciona a la capa de red una interfaz de servicio bien definida
@@ -43,13 +44,13 @@ Servicios:
 * **Conteo de bytes:** Se hace una suma de verificación para validar si se recibió el mensaje sin errores de transmisión, en caso de presentarse errores se reenvía la trama. El bit de inicio da la longitud del paquete de bytes, sucesiivamente
 * **Bytes bandera con relleno de bytes:** Hay un byte bandera como delimitador inicial y final. Dos bytes consecutivos señalan el final de la trama y el inicio de la siguiente. Si se pierde la sincronización entonces se busca el flag. Problema: puede que el byte bandera aparezca en los datos
 
-1. **Control de Errores**
+2. **Control de Errores**
 
 El proceso de regular la entrega confiable de datos a través de la retroalimentación del emisor
 Se usan temporizadores para el tiempo de espera de los mensajes de confirmación
 
-1. **Control de Flujo**
-
+3. **Control de Flujo**
+Supervisa que no haya colisiones en el uso de datos
 * Control de flujo basado en retroalimentación
 * Control de flujo basado en tasa
 
