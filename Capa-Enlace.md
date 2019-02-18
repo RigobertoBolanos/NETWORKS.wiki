@@ -26,6 +26,14 @@ A)Ethernet (DIX): Preámbulo(8), Dirección destino(6), Dirección origen(6), Ti
 
 B)IEEE 802.3: Preámbulo(8), Dirección destino(6), Dirección origen(6), Longitud (2), Datos(0-1500), Relleno (0-46), Suma de verificación (4)
 
+Preámbulo: Indica al receptor si es una trama Ethernet o IEE 802.3, el primer bit despues del ultimo bit de preambulo indica si es multicasting(0) o broadcasting(1)
+
+Tipo: Indica a qué proceso darle la trama: Ej: si es IPv4
+
+Suma de verificación: Determina si los bits de la trama se recibieron correctamente
+
+Datos: los datos son rellenados para completar el tamaño de la trama
+
 ### 4.3.4. Ethernet Conmutada
 Nuevo patrón de cableado, en donde cada estación cuenta con un cable dedicado a que llegue a un hub (concentrador) central). Un hub simplemente conecta de manera eléctrica todos los cables que llegan a él, como si estuvieran soldados en conjuntos 
 
@@ -54,3 +62,9 @@ Supervisa que no haya colisiones en el uso de datos
 * Control de flujo basado en retroalimentación
 * Control de flujo basado en tasa
 
+#QUÉ DISPOSITIVO PERTENECE A QUE CAPA
+Física: hub, repetidor
+Enlace: Puente, switch
+Red: Enrutador
+Transporte: Puerta de enlace de transporte
+Aplicación: Puerta de enlace de aplicación
