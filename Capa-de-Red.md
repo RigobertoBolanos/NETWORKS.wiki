@@ -29,6 +29,19 @@ En la capa de red, la internet puede verse como un conjunto de redes o sistemas 
 
 El protocolo de capa de red *IP* proporciona un medio de mejor esfuerzo no orientado a conexión para transportar paquetes de la fuente al destino. La capa de transporte toma flujos de datos y los divide para poder enviarlos como paquetes IP. Los enrutadores IP reenvían cada paquete a través de Internet, a lo largo de una ruta de un enrutador a otro, hasta llegar al destino. En el destino, la capa de red entrega los datos a la capa de transporte, que a su vez los entrega al proceso receptor. Cuando todas las piezas llegan finalmente a la máquina de destino, la capa de red las vuelve a ensamblar para formar el datagrama original. A continuación este datagrama se entrega a la capa de transporte.
 
+## 5.6.1. Protocolo IP versión 4
+Datagrama IPv4 consiste en 2 partes: 
+* Encabezado
+* Cuerpo o carga útil
 
+## 5.6.2. Direcciones IP
+**Una dirección IP en realidad no se refiere a un host, sino a una interfaz de red**
+
+## 5.6.3. IP versión 6
+* Direcciones más largas
+*  Simplificación del encabezado, mejora la velocidad de transmisión real y el retardo
+* Soporte mejorado para las opciones, campos de encabezado opcionales
+* Grandes avances de seguridad
+* Énfasis en la calidad del servicio
 
 
